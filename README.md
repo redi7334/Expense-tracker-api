@@ -100,7 +100,7 @@ This writes every transaction to `transactions.csv` and the monthly totals to `t
 ## Tests
 
 ```bash
-docker compose exec web python manage.py test expenses/tests
+docker compose exec web python manage.py test
 ```
 
 ## Project structure
